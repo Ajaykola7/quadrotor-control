@@ -1,0 +1,104 @@
+{
+ "Cascaded PID (Euler angles)": [
+  {
+   "tilt_deg": [
+    0,
+    45
+   ],
+   "recovered": 0.85,
+   "median_height_lost": 0.08985916585004894
+  },
+  {
+   "tilt_deg": [
+    45,
+    90
+   ],
+   "recovered": 0.475,
+   "median_height_lost": 1.390279124170883
+  },
+  {
+   "tilt_deg": [
+    90,
+    135
+   ],
+   "recovered": 0.325,
+   "median_height_lost": 6.0326813801458385
+  },
+  {
+   "tilt_deg": [
+    135,
+    180
+   ],
+   "recovered": 0.3,
+   "median_height_lost": 7.593843017691286
+  }
+ ],
+ "Geometric + flatness feed-forward": [
+  {
+   "tilt_deg": [
+    0,
+    45
+   ],
+   "recovered": 0.95,
+   "median_height_lost": 0.127519919971121
+  },
+  {
+   "tilt_deg": [
+    45,
+    90
+   ],
+   "recovered": 0.775,
+   "median_height_lost": 0.9759537394593689
+  },
+  {
+   "tilt_deg": [
+    90,
+    135
+   ],
+   "recovered": 0.9,
+   "median_height_lost": 1.5387594106292415
+  },
+  {
+   "tilt_deg": [
+    135,
+    180
+   ],
+   "recovered": 0.825,
+   "median_height_lost": 2.848214178287213
+  }
+ ],
+ "Geometric, tilt first": [
+  {
+   "tilt_deg": [
+    0,
+    45
+   ],
+   "recovered": 1.0,
+   "median_height_lost": 0.08792876790851878
+  },
+  {
+   "tilt_deg": [
+    45,
+    90
+   ],
+   "recovered": 0.925,
+   "median_height_lost": 0.8186893040815448
+  },
+  {
+   "tilt_deg": [
+    90,
+    135
+   ],
+   "recovered": 1.0,
+   "median_height_lost": 1.3022634673185038
+  },
+  {
+   "tilt_deg": [
+    135,
+    180
+   ],
+   "recovered": 1.0,
+   "median_height_lost": 2.7808093129886675
+  }
+ ]
+}

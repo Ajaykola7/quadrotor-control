@@ -1,0 +1,14 @@
+{
+ "Clip each rotor": {
+  "crashed": true,
+  "height_lost": 2.9916482349282667,
+  "time_to_10cm": null,
+  "peak_rotor_demand": 90.74521397216846
+ },
+ "Roll and pitch first, then thrust, then yaw": {
+  "crashed": false,
+  "height_lost": 0.5446983520432069,
+  "time_to_10cm": 2.624,
+  "peak_rotor_demand": 165.5388124162819
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "Steady 6 m/s wind with 2 m/s gusts": {
+  "Cascaded PID (Euler angles)": 0.08095696840243735,
+  "Geometric + flatness feed-forward": 0.12250523074880312,
+  "Geometric + feed-forward + force observer": 0.014915631164255608
+ },
+ "20% heavier than the controller thinks": {
+  "Cascaded PID (Euler angles)": 0.13710748656370889,
+  "Geometric + flatness feed-forward": 0.22130917348118218,
+  "Geometric + feed-forward + force observer": 0.008707434968124705
+ }
+}

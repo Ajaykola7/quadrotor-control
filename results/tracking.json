@@ -1,0 +1,102 @@
+[
+ {
+  "peak_speed": 2,
+  "peak_acceleration": 1.0624909876304844,
+  "Cascaded PID (Euler angles)": {
+   "rmse": 0.006158816323930981,
+   "max_tilt_error_deg": 0.3931621546749046,
+   "max_attitude_error_deg": 0.393381500244942,
+   "crashed": false,
+   "share_of_time_rotors_short": 0.0
+  },
+  "Geometric, no feed-forward": {
+   "rmse": 0.005993042457180972,
+   "max_tilt_error_deg": 0.39308891500963095,
+   "max_attitude_error_deg": 0.3931754809992164,
+   "crashed": false,
+   "share_of_time_rotors_short": 0.0
+  },
+  "Geometric + flatness feed-forward": {
+   "rmse": 5.4446176089657294e-05,
+   "max_tilt_error_deg": 0.0004395226399222576,
+   "max_attitude_error_deg": 0.0004415636080230622,
+   "crashed": false,
+   "share_of_time_rotors_short": 0.0
+  }
+ },
+ {
+  "peak_speed": 4,
+  "peak_acceleration": 4.249963950521938,
+  "Cascaded PID (Euler angles)": {
+   "rmse": 0.0437137975372471,
+   "max_tilt_error_deg": 3.0961784251900797,
+   "max_attitude_error_deg": 4.017328496117288,
+   "crashed": false,
+   "share_of_time_rotors_short": 0.0
+  },
+  "Geometric, no feed-forward": {
+   "rmse": 0.04151541617893211,
+   "max_tilt_error_deg": 3.098260204066936,
+   "max_attitude_error_deg": 3.0994996723216004,
+   "crashed": false,
+   "share_of_time_rotors_short": 0.0
+  },
+  "Geometric + flatness feed-forward": {
+   "rmse": 0.001099629258184251,
+   "max_tilt_error_deg": 0.023196095576470687,
+   "max_attitude_error_deg": 0.023196168638694347,
+   "crashed": false,
+   "share_of_time_rotors_short": 0.0
+  }
+ },
+ {
+  "peak_speed": 6,
+  "peak_acceleration": 9.562418888674364,
+  "Cascaded PID (Euler angles)": {
+   "rmse": 0.14678965120440443,
+   "max_tilt_error_deg": 9.84459559576864,
+   "max_attitude_error_deg": 15.591267787986764,
+   "crashed": false,
+   "share_of_time_rotors_short": 0.0028696826468602296
+  },
+  "Geometric, no feed-forward": {
+   "rmse": 0.11795635257593884,
+   "max_tilt_error_deg": 9.925586029121899,
+   "max_attitude_error_deg": 9.925977979315215,
+   "crashed": false,
+   "share_of_time_rotors_short": 0.0021944632005401754
+  },
+  "Geometric + flatness feed-forward": {
+   "rmse": 0.004941118245461676,
+   "max_tilt_error_deg": 0.49394217824853776,
+   "max_attitude_error_deg": 0.4965046923858466,
+   "crashed": false,
+   "share_of_time_rotors_short": 0.0
+  }
+ },
+ {
+  "peak_speed": 8,
+  "peak_acceleration": 16.99985580208775,
+  "Cascaded PID (Euler angles)": {
+   "rmse": 1.7148886470818605,
+   "max_tilt_error_deg": 92.77656972783198,
+   "max_attitude_error_deg": 99.80463411143934,
+   "crashed": false,
+   "share_of_time_rotors_short": 0.9882961962637857
+  },
+  "Geometric, no feed-forward": {
+   "rmse": 0.2953481940613253,
+   "max_tilt_error_deg": 18.76554077594059,
+   "max_attitude_error_deg": 55.68942315039743,
+   "crashed": false,
+   "share_of_time_rotors_short": 0.9975241953634931
+  },
+  "Geometric + flatness feed-forward": {
+   "rmse": 0.04991991301871362,
+   "max_tilt_error_deg": 30.102563580966585,
+   "max_attitude_error_deg": 131.2598501454447,
+   "crashed": false,
+   "share_of_time_rotors_short": 0.9930227323880261
+  }
+ }
+]

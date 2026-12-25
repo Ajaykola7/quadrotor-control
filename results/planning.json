@@ -1,0 +1,62 @@
+{
+ "Minimum acceleration": {
+  "snap_integral": 3421.77985187974,
+  "durations": [
+   1.9623111405935658,
+   2.0670403234573658,
+   2.002226640483175,
+   1.9077918307160948,
+   2.1667132678552186,
+   1.8939167968945807
+  ],
+  "Geometric, no feed-forward": 0.028532728549481835,
+  "peak_rotor_demand": 5.162409264270371,
+  "peak_body_rate_deg": 60.907355259728845,
+  "Geometric + flatness feed-forward": 0.003335970409107586
+ },
+ "Minimum jerk": {
+  "snap_integral": 1629.2205973999164,
+  "durations": [
+   1.9623111405935658,
+   2.0670403234573658,
+   2.002226640483175,
+   1.9077918307160948,
+   2.1667132678552186,
+   1.8939167968945807
+  ],
+  "Geometric, no feed-forward": 0.02919678793856011,
+  "peak_rotor_demand": 4.872400369617305,
+  "peak_body_rate_deg": 42.90509697719583,
+  "Geometric + flatness feed-forward": 0.003270613154012661
+ },
+ "Minimum snap": {
+  "snap_integral": 1107.618063737054,
+  "durations": [
+   1.9623111405935658,
+   2.0670403234573658,
+   2.002226640483175,
+   1.9077918307160948,
+   2.1667132678552186,
+   1.8939167968945807
+  ],
+  "Geometric, no feed-forward": 0.03810537209938726,
+  "peak_rotor_demand": 4.722066704702309,
+  "peak_body_rate_deg": 49.86725506352274,
+  "Geometric + flatness feed-forward": 0.003623148295116207
+ },
+ "Minimum snap, times optimised": {
+  "snap_integral": 128.20409465456072,
+  "durations": [
+   2.916054124777632,
+   1.5144427555571747,
+   1.337353526446501,
+   1.1635627891593583,
+   1.7306096108890023,
+   3.337977193170332
+  ],
+  "Geometric, no feed-forward": 0.022836568550389128,
+  "peak_rotor_demand": 4.3680527757194945,
+  "peak_body_rate_deg": 18.212833320735246,
+  "Geometric + flatness feed-forward": 0.002215779206902243
+ }
+}
