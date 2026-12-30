@@ -69,7 +69,7 @@ def main():
     jump.legend(fontsize=7.5)
     figure.tight_layout()
     (ROOT / "docs").mkdir(exist_ok=True)
-    figure.savefig(ROOT / "docs/overview.png", dpi=130, bbox_inches="tight")
+    figure.savefig(ROOT / "docs/overview.png", dpi=130, bbox_inches="tight", metadata={"Software": None})
     print("wrote docs/overview.png")
 
 
